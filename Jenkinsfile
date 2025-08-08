@@ -4,7 +4,7 @@ pipeline{
     stages{
         stage('Clone Repo'){
            steps{
-                git 'https://github.com/harshdharia030/Assignment_2.git'
+                git 'https://github.com/harshdharia030/devsecops-assignment2.git'
            }
         }
         stage('Build Docker Image'){
